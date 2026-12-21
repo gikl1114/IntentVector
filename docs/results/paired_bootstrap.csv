@@ -1,0 +1,2 @@
+comparison,accuracy_pp,low95_pp,high95_pp,groups,resamples
+X-B,1.5,0.4,2.7,250,3000
